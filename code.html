@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Yaidy Marcela Mosquera Cañizales</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Yaidy Marcela Mosquera Cañizales</h1>
+        <h2>Auxiliar Contable y Financiera</h2>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#bienvenida">Inicio</a></li>
+            <li><a href="#quien-soy">¿Quién Soy Yo?</a></li>
+            <li><a href="#formacion">Formación Académica</a></li>
+            <li><a href="#experiencia">Experiencia Laboral</a></li>
+            <li><a href="#servicios">Servicios que Ofrezco</a></li>
+            <li><a href="#beneficios">Beneficios de Contratarme</a></li>
+            <li><a href="#portafolio">Portafolio de Videos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#admin">Administrar Imágenes</a></li>
+        </ul>
+    </nav>
+
+    <section id="bienvenida">
+        <h2>Bienvenida</h2>
+        <p>Empecemos</p>
+    </section>
+
+    <section id="quien-soy">
+        <h2>¿Quién Soy Yo?</h2>
+        <p>Soy Yaidy Marcela Mosquera Cañizales, Auxiliar Contable con formación en manejo de registros contables, conciliaciones bancarias y apoyo en nómina. Me especializo en ayudar a emprendedores y pequeñas empresas a mantener sus finanzas organizadas y claras.</p>
+    </section>
+
+    <section id="formacion">
+        <h2>Formación Académica</h2>
+        <ul>
+            <li>Técnico Laboral en Auxiliar Contable y Financiero - Centro De Sistemas Del Valle, Cali - Valle del Cauca (2024)</li>
+            <li>Curso de Ceja y Pestañas - Eleganza, Cali - Valle del Cauca (2025)</li>
+            <li>Curso de Maquillaje Profesional - Eleganza, Cali - Valle del Cauca (2025)</li>
+        </ul>
+    </section>
+
+    <section id="experiencia">
+        <h2>Experiencia Laboral</h2>
+        <p>Empresa: Tienda y Variedades 4 Esquinas</p>
+        <p>Jefe: Jose Rafael Gamez</p>
+        <p>Año: 2023 - 2025</p>
+    </section>
+
+    <section id="servicios">
+        <h2>Servicios que Ofrezco</h2>
+        <ul>
+            <li>Registro de ingresos y egresos</li>
+            <li>Conciliaciones bancarias</li>
+            <li>Manejo básico de nómina</li>
+            <li>Organización documental y administrativa</li>
+            <li>Atención al cliente y asesoría personalizada</li>
+            <li>Registro de inventario y liquidación</li>
+        </ul>
+    </section>
+
+    <section id="beneficios">
+        <h2>Beneficios de Contratarme</h2>
+        <ul>
+            <li>Ahorro de tiempo en la gestión administrativa</li>
+            <li>Organización y control digital de tus finanzas</li>
+            <li>Apoyo profesional a bajo costo</li>
+            <li>Trabajo personalizado según necesidades</li>
+            <li>Cumplimiento legal y tributario</li>
+            <li>Confidencialidad y ética profesional</li>
+            <li>Adaptabilidad y crecimiento conjunto</li>
+        </ul>
+    </section>
+
+    <section id="portafolio">
+        <h2>Portafolio de Videos</h2>
+        <p>Presentación de trabajos apoyados visualmente en plataformas.</p>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Correo electrónico: <a href="mailto:yaidyucc@hotmail.com">yaidyucc@hotmail.com</a></p>
+        <p>Instagram: <a href="https://instagram.com/yaidy.ugc">@yaidy.ugc</a>, <a href="https://instagram.com/makeupbyyaidy">@makeupbyyaidy</a></p>
+        <p>Ubicación: Cali - Valle</p>
+    </section>
+
+    <section id="admin">
+        <h2>Administrar Imágenes</h2>
+        <form id="admin-form" onsubmit="return checkPassword()">
+            <label for="password">Contraseña:</label>
+            <input type="password" id="password" required>
+            <button type="submit">Acceder</button>
+        </form>
+        <div id="admin-content" style="display:none;">
+            <h3>Cargar Imágenes</h3>
+            <input type="file" id="imageUpload" multiple>
+            <button onclick="uploadImages()">Subir Imágenes</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Yaidy Marcela Mosquera Cañizales. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        function checkPassword() {
+            const password = document.getElementById('password').value;
+            if (password === 'yaidy123') {
+                document.getElementById('admin-content').style.display = 'block';
+                return false; // Prevent form submission
+            } else {
+                alert('Contraseña incorrecta');
+                return false; // Prevent form submission
+            }
+        }
+
+        function uploadImages() {
+            const files = document.getElementById('imageUpload').files;
+            // Aquí puedes agregar la lógica para manejar la carga de imágenes
+            alert('Imágenes subidas (simulación).');
+        }
+    </script>
+</body>
+</html>
